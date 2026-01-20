@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+        <title>Bookings</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header style="background-color: black; text-align: center; width: 1000px;" class="title">
+        <h1 style="color: rgb(250, 211, 190); font-size: 50px;">Andre's Pub</h1>
+        <a href="mailto:andrekotzee0@gmail.com">Contact us</a>
+        <a href="homePage.html">Home</a>
+        </header>
+
+        <div class="Heading">
+            <h2 style="text-align: center; font-size: 30px;"><u>Book a table</u></h2>
+        </div>
+        <br>
+        <div class="content">
+            <div class="information" style="background-color: slategrey;">
+                <p> Please call us if you can’t find a table to suit your party - we may be able to move stuff around and fit you in. 
+                    Groups of up to 6 people will be confirmed instantly if there is a table available.  
+                    Groups of 7 or more will need your booking to be confirmed by our team, usually within 24 hrs.
+                    You can book up to 11am on the day of your booking, after this give us a call and we will do our 
+                    best to reserve you a table the old fashioned way.
+                </p>
+                <p>
+                    If any allergies or dietary concerns that we should know about, please email us at <a style="color: black;"><u>andrespub@gmail.com</u></a>.<br>
+                    Or call us at <a style="color: black;"><u>09265721346</u></a>
+                </p>
+            </div>
+
+            <div class="signUp" style="background-color: slategrey;">
+                <h2 style="text-align: center;"><u>Sign Up</u></h2>
+                <form action="index.php" method="POST" style="padding-left: 10px;">
+                    
+                <div class="form-row">
+                    <!--First Name Input-->
+                    <label for="First Name">First Name</label>
+                    <input type="text" id="FirstName" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Surname Input-->
+                    <label for="Surname">Surname</label>
+                    <input type="text" id="Surname" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Number of Guests Input-->
+                    <label for="Guest">Guests</label>
+                    <input type="number" id="Guest" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Date Input-->
+                    <label for="Date">Date</label>
+                    <input type="date" id="date" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Time Input-->
+                    <label for="Time">Time</label>
+                    <input type="time" id="date" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Email Input-->
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Phone Number Input-->
+                    <label for="Number">Phone Number</label>
+                    <input type="tel" id="tel" class="input">
+                </div>
+                    <br>
+                <div class="form-row">
+                    <!--Request Input-->
+                    <label for="Number">Special Requests</label>
+                    <input type="text" id="request" class="input" style="height: 20px;">
+                </div>
+                <br>
+                <button style="border-radius:5px; cursor: pointer;"><b>Submit</b></button>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,166 @@
+body{
+    background-image: url(pub.jpg);
+}
+
+a{
+    color: rgb(250, 211, 190);
+}
+
+li{
+    font-size: 20px;
+}
+
+.title{
+  margin-left:auto;
+  margin-right: auto;
+  border-radius: 20px;
+}
+
+.menu-headings {
+  display: flex;
+  justify-content: space-between;   
+  max-width: 900px;   /* controls how far apart they are */
+  margin: 0 auto;     /* centers the container */
+  padding: 0 20px;
+}
+
+
+.menu-headings h3 {
+  margin: 0;
+}
+
+.food{
+  display: grid;
+  grid-template-columns: 1fr 1.2fr; /* second column wider */
+  max-width: 10000px;
+  margin: 0 auto 0 0px;
+  column-gap: 80px; /* space between columns */
+}
+
+.location{
+  /*Combination on margin-left and margin-right being auto centres the container*/
+  margin-left: auto;
+  margin-right: auto;
+  width: 915px;
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.options{
+  margin-left: auto;
+  margin-right: auto;
+  width: 1000px;
+}
+
+.gallery{
+  display: inline-block;
+  border: 1px solid grey;
+  width: 300px;
+}
+.gallery:hover{
+  border: 5px solid black;
+  border-radius: 10px;
+}
+.gallery img{
+  width: 100%;
+  height: auto;
+}
+
+.menu{
+  background-color: slategrey;
+}
+
+.description{
+  width: 600px;
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.Heading{
+  background-color: rgb(250, 211, 190);
+  width: 500px;
+  border-style: solid;
+  border-radius: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.openingHours{
+  position: relative;
+  width: 850px;
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.content{
+  display: grid;
+  grid-template-columns: 750px 1fr;
+  gap: 40px; /* space between the two boxes */
+  justify-content: center; /* keeps layout centered */
+  align-items: start;
+}
+
+.rooms{
+  background-color: rgb(250, 211, 190);
+  width: 250px;
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.roomPhotos{
+  background-color: slategrey;
+  width: auto;
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.photos{
+  display: flex;
+  justify-content: space-between; /*Evenly spaces the photos across the container*/
+}
+
+.photos img{
+  flex: 1;  /* each image takes equal width */
+  object-fit: cover;
+}
+
+.titlePositioning{
+  padding-left: 70px;
+  padding-top: 20px;
+}
+
+.photosPositioning{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hover:hover{
+  border: 5px solid black;
+  border-radius: 10px;
+}
+
+.information{
+  padding: 5px;
+  width: 750px;
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.signUp{
+  border-style: solid;
+  border-radius: 20px;
+}
+
+.input{
+  border-radius: 5px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.form-row label {
+  width: 100px; /* same width for all labels */
+}
